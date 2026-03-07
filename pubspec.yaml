@@ -1,0 +1,57 @@
+name: barberia_app # Nombre de tu proyecto
+description: A new Flutter project. # Descripción de tu proyecto
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Esta es la línea importante para compatibilidad con Dart 3.x
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8 # Versión actualizada para mayor compatibilidad
+  carousel_slider: ^5.1.1 # ¡ACTUALIZADO! Esta es la clave para resolver el conflicto de CarouselController
+  dots_indicator: ^3.0.0  # Mantenemos esta versión si es la que deseas, o la actualizamos a ^4.0.1
+  
+  # Añadiendo las dependencias que mencionaste en tus errores previos
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  intl: ^0.20.2
+  flutter_localizations: # Necesario para intl si vas a usarlo para internacionalización
+    sdk: flutter
+  provider: ^6.1.5+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0 # Versión actualizada para mayor compatibilidad y mejores lints
+  # Considera ^4.0.0 o incluso ^5.0.0 si quieres lints más estrictos y actualizados
+
+flutter:
+  uses-material-design: true
+
+  # Para añadir recursos a tu aplicación, añade una sección de assets, así:
+  assets:
+    - assets/images/ # Asegúrate de tener esta línea si usas imágenes locales
+    # - assets/icons/ # Si añades iconos personalizados
+    # - assets/fonts/ # Si añades fuentes personalizadas
+    # Si tienes carpetas como 'assets/images/logo.png', 'assets/images/barber_bg.jpg',
+    # esta línea es suficiente para incluir todo el contenido de 'assets/images/'.
+
+  # Para añadir fuentes personalizadas a tu aplicación, añade una sección de fonts aquí.
+  # fonts:
+  #   - family: YourCustomFont
+  #     fonts:
+  #       - asset: assets/fonts/YourCustomFont-Regular.ttf
+  #       - asset: assets/fonts/YourCustomFont-Bold.ttf
+  #         weight: 700
+
+# ¡IMPORTANTE! Hemos ELIMINADO la sección 'dependency_overrides'
+# ya que estaba forzando una versión problemática de carousel_slider.
+# Al actualizar la dependencia directamente arriba, ya no es necesaria.
